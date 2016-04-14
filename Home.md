@@ -1,3 +1,3 @@
 Welcome to the pkmn wiki!
 
-[[species index|species-index]]
+[[Sample Taxonomy File|sample-taxomony]]
